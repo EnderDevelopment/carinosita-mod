@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "carinosa",
+  "version": "1.0.0",
+  "name": "Cari\u00f1osa",
+  "description": "A lovely mod: hug players with the Cari\u00f1o Scepter and share hearts with the Loving Heart item.",
+  "authors": [
+    "EnderDevelopment"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.carinosa.CarinosaMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1"
+  }
+}
